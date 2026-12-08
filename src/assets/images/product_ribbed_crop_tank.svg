@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" rx="24" fill="#FAF6FA"/>
+  <ellipse cx="200" cy="242" rx="92" ry="12" fill="#EBD8EA" opacity="0.65"/>
+  <!-- Cropped Ribbed Tank Top -->
+  <path d="M148 58L165 58C171 84 185 98 200 98C215 98 229 84 235 58L252 58L258 112C250 132 252 168 260 202C228 210 172 210 140 202C148 168 150 132 142 112L148 58Z" fill="#F2BFD9" stroke="#C4739E" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Ribbed vertical lines -->
+  <path d="M158 106V198M172 104V201M186 104V203M200 105V203M214 104V203M228 104V201M242 106V198" stroke="#E29CC0" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- Neckline & armhole trim -->
+  <path d="M165 58C171 84 185 98 200 98C215 98 229 84 235 58" stroke="#A65581" stroke-width="3" stroke-linecap="round"/>
+  <path d="M142 112C148 102 152 84 148 58M258 112C252 102 248 84 252 58" stroke="#A65581" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Hem seam -->
+  <path d="M142 194C172 201 228 201 258 194" stroke="#B66390" stroke-width="2" stroke-dasharray="4 3"/>
+</svg>

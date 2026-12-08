@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" rx="24" fill="#FAF7F5"/>
+  <ellipse cx="200" cy="260" rx="115" ry="12" fill="#E6DCD5" opacity="0.65"/>
+  <!-- Knit midi skirt -->
+  <path d="M150 132H250L272 246C228 256 172 256 128 246L150 132Z" fill="#DFC8CE" stroke="#B08A95" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="149" y="126" width="102" height="14" rx="4" fill="#CEB0B8" stroke="#B08A95" stroke-width="2"/>
+  <path d="M168 144L154 244M188 144L180 247M212 144L220 247M232 144L246 244" stroke="#C5A3AD" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- Soft knit cropped pullover above skirt -->
+  <path d="M170 42C184 48 216 48 230 42L272 60L292 122L264 130L248 86V122H152V86L136 130L108 122L128 60L170 42Z" fill="#F4EAE6" stroke="#B08A95" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M170 42C184 52 216 52 230 42" stroke="#9B727E" stroke-width="3" stroke-linecap="round"/>
+</svg>

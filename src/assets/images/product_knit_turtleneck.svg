@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" rx="24" fill="#F8F5FB"/>
+  <ellipse cx="200" cy="252" rx="115" ry="14" fill="#E6DCF0" opacity="0.65"/>
+  <!-- Turtleneck collar -->
+  <path d="M168 48C168 42 178 38 200 38C222 38 232 42 232 48L235 76C222 82 178 82 165 76L168 48Z" fill="#EFE4F6" stroke="#C5B0D8" stroke-width="2.5"/>
+  <path d="M174 52V74M184 50V76M194 49V77M206 49V77M216 50V76M226 52V74" stroke="#D7C4E6" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- Sweater body & sleeves -->
+  <path d="M165 74L114 96L74 176L106 190L132 132V238C156 244 244 244 268 238V132L294 190L326 176L286 96L235 74C220 82 180 82 165 74Z" fill="#F5EEF9" stroke="#C5B0D8" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Soft knit vertical ribs -->
+  <path d="M154 96V224M172 94V226M190 92V227M210 92V227M228 94V226M246 96V224" stroke="#DFCEE9" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5"/>
+  <!-- Hem & cuffs ribbing -->
+  <path d="M132 222C156 227 244 227 268 222V238C244 244 156 244 132 238V222Z" fill="#EADCF3" stroke="#C5B0D8" stroke-width="2"/>
+  <path d="M80 164L112 178L106 190L74 176L80 164Z" fill="#EADCF3" stroke="#C5B0D8" stroke-width="2"/>
+  <path d="M320 164L288 178L294 190L326 176L320 164Z" fill="#EADCF3" stroke="#C5B0D8" stroke-width="2"/>
+</svg>
